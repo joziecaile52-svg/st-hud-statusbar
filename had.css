@@ -1,0 +1,136 @@
+/* 状态HUD样式 - 适配深色主题 */
+#state-hud-panel {
+位置：固定；
+正确的：20px；20px；20px；20px；20px；20px；20px；20px；20px；20px；20px；20px；
+顶端：80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；80px；
+宽度：300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；300px；
+最大高度：calc(100VH-160px)；(100VH-160px)；
+溢出-y：自动；
+背景：RGBA(8，12，24，0.88)；(8，12，24，0.88)；(8，12，24，0.88)；(8，12，24，0.88)；(8，12，24，0.88)；(8，12，24，0.88)；(8，12，24，0.88)；(8，12，24，0.88)；(8，12，24，0.88)；(8，12，24，0.88)；(8，12，24，0.88)；(8，12，24，0.88)；(8，12，24，0.88)；(8，12，24，0.88)；(8，12，24，0.88)；(8，12，24，0.88)；(8，12，24，0.88)；(8，12，24，0.88)；(8，12，24，0.88)；(8，12，24，0.88)；(8，12，24，0.88)；(8，12，24，0.88)；(8，12，24，0.88)；(8，12，24，0.88)；(8，12，24，0.88)；(8，12，24，0.88)；(8，12，24，0.88)；(8，12，24，0.88)；(8，12，24，0.88)；(8，12，24，0.88)；(8，12，24，0.88)；(8，12，24，0.88)；
+背景过滤器：模糊(12pX)；(12pX)；(12pX)；(12pX)；(12pX)；(12pX)；(12pX)；(12pX)；(12pX)；(12px)；(12px)；(12px)；(12px)；(12px)；(12px)；(12px)；(12px)；)；(12pX)；(12pX)；(12pX)；(12pX)；(12pX)；(12pX)；(12pX)；(12pX)；(12pX)；(12pX)；(12pX)；(12pX)；(12pX)；(12pX)；(12pX)；(12pX)；(12px)；(12px)；(12px)；(12px)；(12px)；(12px)；(12px)；(12px)；)；(12pX)；(12pX)；(12pX)；(12pX)；(12pX)；(12pX)；(12pX)；
+边界：1pX固体RGBA(0，180，255，0.3)；1pX RGBA(0，180，255，0.3)；1pX RGBA(0，180，255，0.3)；1pX RGBA(0，180，255，0.3)；1pX RGBA(0，180，255，0.3)；1pX固体RGBA(0，180，255，0.3)；1pX RGBA(0，180，255，0.3)；1pX固体RGBA(0，180，255，0.3)；1pX RGBA(0，180，255，0.3)；1pX RGBA(0，180，255，0.3)；1pX固体RGBA(0，180，255，0.3)；1pX固体RGBA(0，180，255，0.3)；1pX固体RGBA(0，180，255，0.3)；1pX RGBA(0，180，255，0.3)；1pX固体RGBA(0，180，255，0.3)；1pX固体RGBA(0，180，255，0.3)；1pX固体RGBA(0，180，255，0.3)；1pX固体RGBA(0，180，255，0.3)；1pX固体RGBA(0，180，255，0.3)；
+边界半径：16px；
+填充：16px18px；
+脸色：#c8d6e5；#c8d6e5；#c8d6e5；#c8d6e5；#c8d6e5；#c8d6e5；#c8d6e5；#c8d6e5；#c8d6e5；#c8d6e5；#c8d6e5；#c8d6e5；#c8d6e5；#c8d6e5；#c8d6e5；#c8d6e5；#c8d6e5；#c8d6e5；#c8d6e5；#c8d6e5；#c8d6e5；#c8d6e5；#c8d6e5；#c8d6e5；#c8d6e5；#c8d6e5；#c8d6e5；#c8d6e5；#c8d6e5；#c8d6e5；#c8d6e5；#c8d6e5；
+字体系列：'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；'Segoe UI'，'NOTO Sans sc'，无衬线；
+字体大小：13px；
+Z指数：999；999；999；999；999；999；999；999；999；999；999；999；999；999；999；999；999；999；999；999；999；999；999；999；999；999；999；999；999；999；999；999；
+盒状阴影：00040pxrgba(0，180，255，0.15)；00040pxrgba(0，180，255，0.15)；00040pxrgba(0，180，255，0.15)；00040pxrgba(0，180，255，0.15)；00040pxrgba(0，180，255，0.15)；00040pxrgba(0，180，255，0.15)；00040pxrgba(0，180，255，0.15)；00040pxrgba(0，180，255，0.15)；00040pxrgba(0，180，255，0.15)；00040pxrgba(0，180，255，0.15)；00040pxrgba(0，180，255，0.15)；00040pxrgba(0，180，255，0.15)；00040pxrgba(0，180，255，0.15)；00040pxrgba(0，180，255，0.15)；00040pxrgba(0，180，255，0.15)；00040pxrgba(0，180，255，0.15)；
+过渡：全部0.3s轻松；
+指针事件：自动;
+滚动条宽度：薄；
+滚动条颜色：RGBA(0,180,255,0.3)透明的；
+}
+#state-hud-panel：：-webkit-scrollbar{width:4px；}
+#state-hud-panel：：-webkit-scrollbar-thumb{background:rgba(0，180，255，0.3)；border-radius:2px；}-hud-panel：：-webkit-scrollbar-thumb{background:rgba(0，180，255，0.3)；border-radius:2px；}-hud-panel：：-webkit-scrollbar-thumb{background:rgba(0，180，255，0.3)；border-radius:2px；}-hud-panel：：-webkit-scrollbar-thumb{background:rgba(0，180，255，0.3)；border-radius:2px；}-hud-panel：：-webkit-scrollbar-thumb{background:rgba(0，180，255，0.3)；border-radius:2px；}-hud-panel：：-webkit-scrollbar-thumb{background:rgba(0，180，255，0.3)；border-ra-hud-panel：：-webkit-scrollbar-thumb{background:rgba(0，180，255，0.3)；border-radius:2px；}-hud-panel：：-webkit-scrollbar-thumb{background:rgba(0，180，255，0.3)；border-radius:2px；}-hud-panel：：-webkit-scrollbar-thumb{background:rgba(0，180，255，0.3)；border-radius:2px；}-hud-panel：：-webkit-scrollbar-thumb{background:rgba(0，180，255，0.3)；border-radius:2px；}-hud-panel：：-webkit-scrollbar-thumb{background:rgba(0，180，255，0.3)；border-radius:2px；}-hud-panel：：-webkit-scrollbar-thumb{background:rgba(0，180，255，0.3)；border-radius:2px；}-hud-panel：：-webkit-scrollbar-thumb{background:rgba(0，180，255，0.3)；border-radius:2px；}-hud-panel：：-webkit-scrollbar-thumb{background:rgba(0，180，255，0.3)；border-radius:2px；}
+
+.HUD标头{HUD标头{HUD标头{HUD标头{HUD标头{HUD标头{HUD标头{HUD标头{HUD标头{HUD标头{HUD标头{HUD标头{HUD标头{HUD标头{HUD标头{HUD标头{HUD标头{HUD标头{HUD标头{HUD标头{HUD标头{HUD标头{HUD标头{HUD标头{HUD标头{HUD标头{HUD标头{HUD标头{HUD标头{HUD标头{HUD标头{HUD标头{HUD标头{HUD标头{
+显示：柔性；
+证明合法-内容：间隔；
+对齐项：居中；
+下边框：1px固体rg BA(0，180，255，0.2)；1pX固体RGBA(0,180,255,0.2);1px ba(0，180，255，0.2)；1pX G ba(0，180，255，0.2)；1pX固体RGBA(0,180,255,0.2);1px固体rg ba(0，180，255，0.2)；1pX RGBA(0,180,255,0.2);1px固体rg BA(0，180，255，0.2)；1pX固体RGBA(0,180,255,0.2);1px固体rg ba(0，180，255，0.2)；1pX固体RGBA(0,180,255,0.2);1px固体rg ba(0，180，255，0.2)；1pX固体RGBA(0,180,255,0.2);1px固体rg ba(0，180，255，0.2)；1pX RGBA(0,180,255,0.2);1px固体rg ba(0，180，255，0.2)；1pX固体RGBA(0,180,255,0.2);1px固体rg ba(0，180，255，0.2)；1pX固体RGBA(0,180,255,0.2);1px固体rg ba(0，180，255，0.2)；1pX固体RGBA(0,180,255,0.2);1px固体rg ba(0，180，255，0.2)；1pX固体RGBA(0,180,255,0.2);
+垫底：8px；
+底边距：10px；
+柔性缠绕：缠绕；
+}
+.HUD-era{颜色：#ffd700；字体粗细：粗体；font-size:14px；}{颜色：#ffd700；字体粗细：粗体；font-size:14px；}HUD-era{颜色：#ffd700；字体粗细：粗体；font-size:14px；}{颜色：#ffd700；字体粗细：粗体；font-size:14px；}HUD-era{颜色：#ffd700；字体粗细：粗体；font-size:14px；}{颜色：#ffd700；字体粗细：粗体；font-size:14px；}HUD-era{颜色：#ffd700；字体粗细：粗体；font-size:14px；}{颜色：#ffd700；字体粗细：粗体；font-size:14px；}HUD-era{颜色：#ffd700；字体粗细：粗体；font-size:14px；}{颜色：#ffd700；字体粗细：粗体；font-size:14px；}HUD-era{颜色：#ffd700；字体粗细：粗体；font-size:14px；}{颜色：#ffd700；字体粗细：粗体；font-size:14px；}HUD-era{颜色：#ffd700；字体粗细：粗体；字体大小：14px；HUD-era{颜色：#ffd700；字体粗细：粗体；font-size:14px；}{颜色：#ffd700；字体粗细：粗体；font-size:14px；}HUD-era{颜色：#ffd700；字体粗细：粗体；font-size:14px；}{颜色：#ffd700；字体粗细：粗体；font-size:14px；}HUD-era{颜色：#ffd700；字体粗细：粗体；font-size:14px；}{颜色：#ffd700；字体粗细：粗体；font-size:14px；}HUD-era{颜色：#ffd700；字体粗细：粗体；font-size:14px；}{颜色：#ffd700；字体粗细：粗体；font-size:14px；}HUD-era{颜色：#ffd700；字体粗细：粗体；font-size:14px；}{颜色：#ffd700；字体粗细：粗体；font-size:14px；}HUD-era{颜色：#ffd700；字体粗细：粗体；font-size:14px；}{颜色：#ffd700；字体粗细：粗体；font-size:14px；}HUD-era{颜色：#ffd700；字体粗细：粗体；字体大小：14px；}{颜色：#ffd700；字体粗细：粗体；font-size:14px；}HUD-era{颜色：#ffd700；字体粗细：粗体；font-size:14px；}{颜色：#ffd700；字体粗细：粗体；font-size:14px；}
+.HUD-time{颜色：#7bed9f；字体大小：12px；}
+.HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}HUD-天气{颜色：#70a1ff；字体大小：12px；}
+
+.HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD D-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{HUD-位置{
+字体大小：14px；14px；14px；14px；14px；14px；14px；14px；14px；14px；14px；14px；14px；14px；14px；14px；14px；14px；14px；14px；14px；14px；14px；14px；14px；14px；14px；14px；14px；14px；
+脸色：#FFF；#fff；#FFF；#FFF；#FFF；#FFF；#FFF；#FFF；#FFF；#FFF；#FFF；#FFF；#FFF；#FFF；#FFF；#FFF；#FFF；#fff；#FFF；#fff；#FFF；#fff；#FFF；#fff；#FFF；#fff；#FFF；#fff；#FFF；#fff；#FFF；#fff;#FFF；#fff；#FFF；#FFF；#FFF；#FFF；#FFF；#FFF；#FFF；#FFF；#FFF；#FFF；#FFF；#FFF；#FFF；#FFF；#FFF；#fff；#FFF；#fff；#FFF；#fff；#FFF；#fff；#FFF；#fff；#FFF；#fff；#FFF；#fff；#FFF；#fff;
+底边距：6px；6px；6px；6px；6px；6px；6px；6px；6px；6px；6px；6px；6px；6px；6px；6px；6px；6px；6px；6px；6px；6px；6px；6px；6px；6px；6Px；6Px；6Px；6Px；6Px；6Px；6Px；6Px；6Px；6Px；6Px；6Px；6Px；6Px；6Px；6Px；6Px；6Px；6Px；6Px；6Px；6Px；6Px；6Px；6Px；6Px；
+背景：RGBA(0，180，255，0.08)；RGBA(0，180,255，0.08)；(0，180，255，0.08)；RGBA(0，180,255，0.08)；(0，180，255，0.08)；RGBA(0，180,255，0.08)；(0，180，255，0.08)；RGBA(0，180,255，0.08)；(0，180，255，0.08)；RGBA(0，180,255，0.08)；(0，180，255，0.08)；RGBA(0，180,255，0.08)；(0，180，255，0.08)；RGBA(0，180,255，0.08)；(0，180，255，0.08)；RGBA(0，180,255，0.08)；(0，180，255，0.08)；RGBA(0，180,255，0.08)；(0，180，255，0.08)；RGBA(0，180,255，0.08)；(0，180，255，0.08)；RGBA(0，180,255，0.08)；(0，180，255，0.08)；RGBA(0，180,255，0.08)；(0，180，255，0.08)；RGBA(0，180,255，0.08)；(0，180，255，0.08)；RGBA(0，180,255，0.08)；(0，180，255，0.08)；RGBA(0，180,255，0.08)；(0，180，255，0.08)；RGBA(0，180,255，0.08)；
+}
+.HUD位置强{颜色：#00FFFF；}{颜色：#00FFFF；}HUD位置强{颜色：#00FFFF；}{颜色：#00FFFF；}HUD位置强{颜色：#00FFFF；}{颜色：#00FFFF；}HUD位置强{颜色：#00FFFF；}{颜色：#00FFFF；}HUD位置强{颜色：#00FFFF；}{颜色：#00FFFF；}HUD位置强{颜色：#00FFFF；}{颜色：#00FFFF；}HUD位置强{颜色：#00FFFF；}{颜色：#00FFFF；}HUD位置强{颜色：#00FFFF；}{颜色：#00FFFF；}HUD位置强{颜色：#00FFFF；}{颜色：#00FFFF；}HUD位置强{颜色：#00FFFF；}{颜色：#00FFFF；}HUD位置强{颜色：#00FFFF；}{颜色：#00FFFF；}HUD位置强{颜色：#00FFFF；}{颜色：#00FFFF；}HUD位置强{颜色：#00FFFF；}{颜色：#00FFFF；}HUD位置强{颜色：#00FFFF；}{颜色：#00FFFF；}HUD位置强{颜色：#00FFFF；}{颜色：#00FFFF；}HUD位置强{颜色：#00FFFF；}{颜色：#00FFFF；}
+
+.HUD-播放器{{
+背景：RGBA(0，180，255，0.08)；RGBA(0，180,255，0.08)；(0，180，255，0.08)；RGBA(0，180,255，0.08)；(0，180，255，0.08)；RGBA(0，180,255，0.08)；(0，180，255，0.08)；RGBA(0，180,255，0.08)；(0，180，255，0.08)；RGBA(0，180,255，0.08)；(0，180，255，0.08)；RGBA(0，180,255，0.08)；(0，180，255，0.08)；RGBA(0，180,255，0.08)；(0，180，255，0.08)；RGBA(0，180,255，0.08)；(0，180，255，0.08)；RGBA(0，180,255，0.08)；(0，180，255，0.08)；RGBA(0，180,255，0.08)；(0，180，255，0.08)；RGBA(0，180,255，0.08)；(0，180，255，0.08)；RGBA(0，180,255，0.08)；(0，180，255，0.08)；RGBA(0，180,255，0.08)；(0，180，255，0.08)；RGBA(0，180,255，0.08)；(0，180，255，0.08)；RGBA(0，180,255，0.08)；(0，180，255，0.08)；RGBA(0，180, 255, 0.08);
+边界半径：8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；8px；
+填充：8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；8px12px；
+底边距：10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；10px；
+左框线：3px固体#00ffff；3px固体#00ffff；3px固体#00ffff；3px固体#00ffff；3px固体#00ffff；3px固体#00ffff；3px固体#00ffff；3px固体#00ffff；3px固体#00ffff；3px固体#00ffff；3px固体#00ffff；3px固体#00ffff；3px固体#00ffff；3px固体#00ffff；3px固体#00ffff；3px固体#00ffff；3px固体#00ffff；3px固体#00ffff；3px固体#00FFFF；3px固体#00FFFF；3px固体#00FFFF；3px固体#00FFFF；3px固体#00FFFF；3px固体#00FFFF；3px固体#00FFFF；3px固体#00FFFF；3px固体#00FFFF；3px固体#00FFFF；3px固体#00FFFF；3px固体#00FFFF；3px固体#00FFFF；3px固体#00FFFF；3px固体#00FFFF；3px固体#00FFFF；3pX固体#00FFFF；3pX固体#00FFFF；
+}
+.hud-player-name{字体大小：18px；字体粗细：粗体；颜色：#FFF；}{字体大小：18px；字体粗细：粗体；颜色：#FFF；{\f2HUD-Player-name{字体大小：18px；字体粗细：粗体；颜色：#FFF；}{字体大小：18px；字体粗细：粗体；颜色：#FFF；}{字体大小：18px；字体粗细：粗体；颜色：#FFF；{\f2HUD-Player-name{字体大小：18px；字体粗细：粗体；颜色：#FFF；}{字体大小：18px；字体粗细：粗体；颜色：#FFF；}{字体大小：18px；字体粗细：粗体；颜色：#FFF；{\f2HUD-Player-name{字体大小：18px；字体粗细：粗体；颜色：#FFF；}{字体大小：18px；字体粗细：粗体；颜色：#FFF；}{字体大小：18px；字体粗细：粗体；颜色：#FFF；{\f2HUD-Player-name{字体大小：18px；字体粗细：粗体；颜色：#FFF；}
+.HUD-玩家-身份{字体大小：12px；颜色：#88AACC；左边距：8px；}HUD-玩家-身份{字体大小：12pX；颜色：#88AACC；左边距：8px；}
+.HUD-player-desc{字体大小：12px；颜色：#aabbcc；页边距顶部：4px；}HUD-player-desc{字体大小：12pX；颜色：#aabbcc；页边距顶部：4px；}
+
+.HUD-stat-bar{HUD-stat-bar{
+显示：柔性；
+对齐项：居中；
+边缘：4px0；4px0；
+字体大小：12px；
+}
+.HUD-stat-label{宽度：56pX；颜色：#8899aa；}HUD-stat-label{宽度：56pX；颜色：#8899AA；}
+.HUD-stat-bar-bg{HUD-stat-bar-bg{
+弯曲：1；1；
+高度：6px；6Px；
+背景：RGBA(255,255,255,0.08);
+边界半径：4px；
+边缘：08px；
+溢出：隐藏；
+}
+.HUD-stat-bar-fill{
+高度：100%；
+边界半径：4px；
+过渡：宽度0.6s轻松；
+}
+.HUD-stat-value{最小宽度：30pX；文本对齐：右；颜色：#f0f8ff; }
+
+.HUD-details{
+上边距：10px；
+上边框：1px固体rgba(0，180，255，0.15)；
+填料顶部：8px；
+}
+.HUD-details摘要{
+光标：指针；
+颜色：#88AACC；
+字体大小：12px；
+填充：4px0；
+}
+.HUD-details摘要：悬停{颜色：#00FFFF; }
+.HUD-details .内容 {
+字体大小：12px；
+颜色：#aabbcc;
+填充：6Px0 0 12px；
+空白：预绕；
+线高：1.5;
+}
+
+.HUD-选择{
+上边距：10px；
+上边框：1px固体RGBA(0，180，255，0.15)；
+填料顶部：8px；
+}
+.HUD-choice-btn {
+显示：块；
+宽度：100%;
+文本对齐：左；
+背景：RGBA(0, 180, 255, 0.06);
+边境：1pX固体RGBA(0, 180, 255, 0.15);
+边界半径：6Px；
+颜色：#c8d6e5；
+字体大小：12px；
+填充：6Px10px；
+边缘：4px0；
+光标：指针；
+过渡：全部0.2s；
+font-family：继承；
+}
+.HUD-choice-btn：悬停{
+背景：RGBA(0, 180, 255, 0.15);
+    border-color: #00FFFF;
+颜色：#FFF；
+}
+.hud-choice-btn：活动{改变：规模(0.97); }
+
+.HUD-summary{
+上边距：8px；
+字体大小：12px；
+颜色：#8899AA；
+左框线：2pX固体RGBA(0,180,255,0.2);
+左填充：10px；
+最大高度：60px；
+overflow-y：自动；
+}
