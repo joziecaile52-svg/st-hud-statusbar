@@ -1,9 +1,9 @@
 {
-    "显示名称"："权谋状态HUD",
+    "display_name": "权谋状态HUD",
     "loading_order": 10,
     "js": "hud.js",
     "css": "hud.css",
-    "作者": "joziecaille52-svg",
-    "版本": "1.0.0",
-    "auto_update": 假的
+    "author": "joziecaille52-svg",
+    "version": "1.0.0",
+    "auto_update": false
 }
